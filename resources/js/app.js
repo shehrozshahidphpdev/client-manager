@@ -1,0 +1,12 @@
+import "./bootstrap.js";
+import "./bootstrap.bundle.min.js";
+import "./jquery-ui.js";
+import "./adminlte.js";
+import "./Chart.min.js";
+import "./core.js";
+import "./dashboard.js";
+import "./daterangepicker.js";
+import "./demo.js";
+import "./jquery.slim.js";
+import "./jquery.vmap.usa.js";
+import "./jquery.knob.min.js";
